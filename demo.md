@@ -1,3 +1,15 @@
+### 🧹 Verification Checklist:
+
+- ✅ **`engine/include/scheduler.h`**: `AlgorithmType` enum reduced exclusively to `ALGO_FCFS`, `ALGO_SJF`, `ALGO_RR`.
+- ✅ **`engine/include/algorithms.h`**: Prototypes reduced strictly to `run_fcfs`, `run_sjf`, and `run_rr`.
+- ✅ **`engine/src/algorithms.c`**: All code for `run_srtf`, `run_priority_np`, `run_priority_p` has been removed.
+- ✅ **`src/types/scheduler.ts`**: TypeScript `AlgorithmType` simplified to `'FCFS' | 'SJF' | 'RR'`.
+- ✅ **`src/engine/fallbackEngine.ts`**: Fallback execution engine contains only FCFS, SJF, and Round Robin logic.
+- ✅ **`src/components/ProcessTable.tsx`**: UI select dropdown displays only FCFS, SJF, and RR.
+- ✅ **`src/hooks/useSchedulerEngine.ts`**: Comparison benchmark mode evaluates only the 3 active algorithms.
+- ✅ **`README.md` & `EXPLANATION_BANGLA.md`**: Comments and documentation updated to reflect the 3 core algorithms.
+
+
 ### 🩺 সহজ একটি বাস্তব জীবনের উদাহরণ:
 
 মনে করো একটি ক্লিনিকে **একজন মাত্র ডাক্তার** আছেন। এই ডাক্তার হলেন আমাদের **CPU**।  

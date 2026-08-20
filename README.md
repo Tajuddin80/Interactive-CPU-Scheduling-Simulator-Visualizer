@@ -73,7 +73,7 @@ cpu-scheduler-pro/
 │   │   └── cJSON.h               # Lightweight C JSON parser & printer
 │   └── src/
 │       ├── main.c                # CLI runner & argument parser
-│       ├── algorithms.c          # FCFS, SJF, SRTF, RR, Priority C implementations
+│       ├── algorithms.c          # FCFS, SJF, RR C implementations
 │       └── cJSON.c               # cJSON implementation
 ├── src/                          # React + TypeScript Frontend
 │   ├── components/

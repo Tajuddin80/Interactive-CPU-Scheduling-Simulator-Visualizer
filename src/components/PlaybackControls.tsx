@@ -45,7 +45,7 @@ export const PlaybackControls: React.FC<PlaybackControlsProps> = ({
   const activeInterval = timeline.find((item) => currentTime >= item.start && currentTime < item.end);
 
   // Compute live ready queue at `currentTime`
-  // Process is ready if arrival_time <= currentTime AND completion_time > currentTime AND (not currently executing if non-RR/SRTF or in ready queue)
+  // Process is ready if arrival_time <= currentTime AND completion_time > currentTime AND (not currently executing if non-RR/SJF or in ready queue)
   const completedPids = new Set(
     processes.filter((p) => p.completion_time > 0 && p.completion_time <= currentTime).map((p) => p.pid)
   );
